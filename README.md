@@ -1,17 +1,16 @@
-<a href="https://www.lundproxy.com/high-bandwidth-proxy.html">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/lundproxy-logo-white.svg">
-    <img alt="LundProxy" src="assets/lundproxy-logo.svg" width="190">
-  </picture>
-</a>
+# High-Bandwidth Proxies for Video Downloads
 
-# High-bandwidth proxies for video and dataset downloads
+<a href="https://www.lundproxy.com/contact.html"><img src="assets/video-banner.png" width="100%" alt="LundProxy offers 10 Gbps+ project capacity for qualified workloads. Contact sales."></a>
 
-Check your proxy connection, download a video with [yt-dlp](https://github.com/yt-dlp/yt-dlp), and measure how quickly a file reaches your Python worker.
+<a href="#connect-your-first-worker"><img src="assets/get-started.png" width="131" alt="Get started"></a>
+<a href="https://www.lundproxy.com/developers/products/high-bandwidth-proxy/"><img src="assets/documentation.png" width="160" alt="Documentation"></a>
+<a href="https://www.lundproxy.com/app/"><img src="assets/dashboard.png" width="128" alt="Dashboard"></a>
+<a href="https://www.lundproxy.com/high-bandwidth-proxy.html#plans"><img src="assets/calculator.png" width="185" alt="Capacity calculator"></a>
+<a href="https://t.me/lundproxy"><img src="assets/telegram.png" width="117" alt="Telegram"></a>
 
-[LundProxy High-Bandwidth Proxies](https://www.lundproxy.com/high-bandwidth-proxy.html) use a pool sized for your sources, file sizes and delivery window. Qualified projects can share **10 Gbps or more across workers** with unmetered traffic within the agreed plan. Individual transfer speeds depend on the source, route and client.
+[LundProxy High-Bandwidth Proxies](https://www.lundproxy.com/high-bandwidth-proxy.html) help you download video, audio and image datasets on a deadline. Qualified projects can share **10 Gbps or more across workers** with unmetered traffic within the agreed plan. Each file’s speed depends on the source, route and client.
 
-[Setup guide](https://www.lundproxy.com/developers/products/high-bandwidth-proxy/) · [Capacity calculator](https://www.lundproxy.com/high-bandwidth-proxy.html#plans) · [Request a project test](https://www.lundproxy.com/contact.html)
+Use these Python examples to [check your exit IP](#connect-your-first-worker), [download a video with yt-dlp](#download-a-video), or [measure a file transfer](#measure-a-file-transfer).
 
 ## Connect your first worker
 
